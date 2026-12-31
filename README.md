@@ -80,6 +80,8 @@ The trained Random Forest model is saved using Joblib:
 
 ```bash
 git clone https://github.com/f2024266265-ship-it/smog-sense-and-AQI-of-Lahore-.git
+```
+
 ## Project Articles
 
 - **Medium Article:** [Read on Medium](https://medium.com/@f2024266265/i-built-smogsense-lahore-a-machine-learning-project-to-predict-tomorrows-aqi-6bb222b6d202)
